@@ -1,0 +1,5 @@
+SourceIP,DestinationIP,SourcePort,DestinationPort,Protocol,TCPFlags,Length,TimeDelta,ProtocolEncoded,Prediction,Result,ResponseAdvice
+42.96.141.35,192.168.1.254,80,59319,HTTP,25,338,0.131173,1,0,正常,正常流量
+42.96.141.35,192.168.1.254,80,59320,HTTP,24,780,0.272531,1,0,正常,正常流量
+42.120.158.95,192.168.1.254,80,59323,TCP,16,2614,1.9e-05,0,0,正常,正常流量
+42.120.158.95,192.168.1.254,80,59327,TCP,16,2614,1.9e-05,0,0,正常,正常流量
